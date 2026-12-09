@@ -1,17 +1,17 @@
 # Paper trading report
 
-Updated 2026-12-08T03:31:49.125381852Z. Fake money only; see the README.
+Updated 2026-12-09T00:42:25.035796606Z. Fake money only; see the README.
 
 | | |
 |---|---|
 | Starting cash | $1000.00 |
-| Cash now | $26.66 |
-| In open positions (cost) | $46.18 |
-| Realized profit | -$927.16 |
-| Settled positions | 839 (154 won) |
-| Predictions graded | 854 |
+| Cash now | $44.03 |
+| In open positions (cost) | $68.28 |
+| Realized profit | -$887.69 |
+| Settled positions | 855 (159 won) |
+| Predictions graded | 873 |
 | Brier score, model | 0.1545 |
-| Brier score, market | 0.1107 |
+| Brier score, market | 0.1116 |
 
 Lower Brier is better. The model only has a real edge if its score beats the market's.
 
@@ -19,6 +19,25 @@ Lower Brier is better. The model only has a real edge if its score beats the mar
 
 | Opened | Market | Side | Contracts | Price | Model | Cost | Result |
 |---|---|---|---|---|---|---|---|
+| 2026-12-08 | `KXHIGHNY-26DEC09-T48` | YES | 50 | 1¢ | 20% | $0.54 | open |
+| 2026-12-08 | `KXHIGHNY-26DEC09-B54.5` | YES | 13 | 2¢ | 9% | $0.28 | open |
+| 2026-12-08 | `KXHIGHNY-26DEC09-B52.5` | NO | 5 | 59¢ | 81% | $3.04 | open |
+| 2026-12-08 | `KXHIGHNY-26DEC09-B50.5` | NO | 6 | 44¢ | 74% | $2.75 | open |
+| 2026-12-08 | `KXHIGHNY-26DEC09-B48.5` | YES | 20 | 4¢ | 23% | $0.86 | open |
+| 2026-12-08 | `KXHIGHCHI-26DEC09-T45` | YES | 40 | 2¢ | 20% | $0.86 | open |
+| 2026-12-08 | `KXHIGHCHI-26DEC09-B51.5` | YES | 22 | 1¢ | 9% | $0.24 | open |
+| 2026-12-08 | `KXHIGHCHI-26DEC09-B47.5` | NO | 13 | 28¢ | 74% | $3.83 | open |
+| 2026-12-08 | `KXHIGHCHI-26DEC09-B45.5` | YES | 3 | 14¢ | 23% | $0.45 | open |
+| 2026-12-08 | `KXHIGHMIA-26DEC09-T88` | YES | 33 | 1¢ | 12% | $0.36 | open |
+| 2026-12-08 | `KXHIGHMIA-26DEC09-B87.5` | YES | 24 | 3¢ | 19% | $0.77 | open |
+| 2026-12-08 | `KXHIGHMIA-26DEC09-B85.5` | NO | 7 | 41¢ | 74% | $2.99 | open |
+| 2026-12-08 | `KXHIGHMIA-26DEC09-B83.5` | NO | 3 | 60¢ | 77% | $1.86 | open |
+| 2026-12-08 | `KXHIGHMIA-26DEC09-B81.5` | YES | 29 | 1¢ | 14% | $0.32 | open |
+| 2026-12-08 | `KXHIGHAUS-26DEC09-T68` | NO | 16 | 73¢ | 93% | $11.91 | open |
+| 2026-12-08 | `KXHIGHAUS-26DEC09-T61` | YES | 50 | 1¢ | 12% | $0.54 | open |
+| 2026-12-08 | `KXHIGHAUS-26DEC09-B67.5` | NO | 14 | 61¢ | 86% | $8.78 | open |
+| 2026-12-08 | `KXHIGHAUS-26DEC09-B63.5` | YES | 34 | 6¢ | 26% | $2.18 | open |
+| 2026-12-08 | `KXHIGHAUS-26DEC09-B61.5` | YES | 50 | 2¢ | 19% | $1.07 | open |
 | 2026-12-07 | `KXHIGHNY-26DEC08-T45` | YES | 30 | 1¢ | 12% | $0.33 | open |
 | 2026-12-07 | `KXHIGHNY-26DEC08-B49.5` | NO | 11 | 31¢ | 77% | $3.58 | open |
 | 2026-12-07 | `KXHIGHNY-26DEC08-B45.5` | YES | 26 | 2¢ | 19% | $0.56 | open |
@@ -34,24 +53,24 @@ Lower Brier is better. The model only has a real edge if its score beats the mar
 | 2026-12-07 | `KXHIGHAUS-26DEC08-B62.5` | YES | 50 | 1¢ | 19% | $0.54 | open |
 | 2026-12-07 | `KXHIGHAUS-26DEC08-B60.5` | YES | 40 | 3¢ | 26% | $1.29 | open |
 | 2026-12-07 | `KXHIGHAUS-26DEC08-B58.5` | YES | 11 | 8¢ | 23% | $0.94 | open |
-| 2026-12-06 | `KXHIGHNY-26DEC07-T66` | NO | 1 | 62¢ | 69% | $0.64 | open |
-| 2026-12-06 | `KXHIGHNY-26DEC07-B70.5` | YES | 23 | 2¢ | 14% | $0.50 | open |
-| 2026-12-06 | `KXHIGHNY-26DEC07-B68.5` | YES | 4 | 13¢ | 23% | $0.56 | open |
-| 2026-12-06 | `KXHIGHNY-26DEC07-B66.5` | NO | 4 | 54¢ | 74% | $2.23 | open |
-| 2026-12-06 | `KXHIGHCHI-26DEC07-T39` | YES | 50 | 2¢ | 31% | $1.07 | open |
-| 2026-12-06 | `KXHIGHCHI-26DEC07-B43.5` | NO | 7 | 51¢ | 86% | $3.70 | open |
-| 2026-12-06 | `KXHIGHCHI-26DEC07-B41.5` | NO | 2 | 62¢ | 77% | $1.28 | open |
-| 2026-12-06 | `KXHIGHCHI-26DEC07-B39.5` | YES | 8 | 8¢ | 26% | $0.69 | open |
+| 2026-12-06 | `KXHIGHNY-26DEC07-T66` | NO | 1 | 62¢ | 69% | $0.64 | won $0.36 |
+| 2026-12-06 | `KXHIGHNY-26DEC07-B70.5` | YES | 23 | 2¢ | 14% | $0.50 | lost -$0.50 |
+| 2026-12-06 | `KXHIGHNY-26DEC07-B68.5` | YES | 4 | 13¢ | 23% | $0.56 | lost -$0.56 |
+| 2026-12-06 | `KXHIGHNY-26DEC07-B66.5` | NO | 4 | 54¢ | 74% | $2.23 | lost -$2.23 |
+| 2026-12-06 | `KXHIGHCHI-26DEC07-T39` | YES | 50 | 2¢ | 31% | $1.07 | lost -$1.07 |
+| 2026-12-06 | `KXHIGHCHI-26DEC07-B43.5` | NO | 7 | 51¢ | 86% | $3.70 | won $3.30 |
+| 2026-12-06 | `KXHIGHCHI-26DEC07-B41.5` | NO | 2 | 62¢ | 77% | $1.28 | lost -$1.28 |
+| 2026-12-06 | `KXHIGHCHI-26DEC07-B39.5` | YES | 8 | 8¢ | 26% | $0.69 | lost -$0.69 |
 | 2026-12-06 | `KXHIGHCHI-26DEC06-B56.5` | YES | 23 | 1¢ | 14% | $0.25 | lost -$0.25 |
 | 2026-12-06 | `KXHIGHCHI-26DEC06-B54.5` | YES | 41 | 1¢ | 23% | $0.44 | lost -$0.44 |
-| 2026-12-06 | `KXHIGHMIA-26DEC07-T89` | YES | 32 | 1¢ | 12% | $0.35 | open |
-| 2026-12-06 | `KXHIGHMIA-26DEC07-B88.5` | YES | 23 | 3¢ | 19% | $0.74 | open |
-| 2026-12-06 | `KXHIGHMIA-26DEC07-B86.5` | NO | 5 | 50¢ | 74% | $2.59 | open |
-| 2026-12-06 | `KXHIGHMIA-26DEC07-B84.5` | NO | 4 | 52¢ | 77% | $2.15 | open |
-| 2026-12-06 | `KXHIGHMIA-26DEC07-B82.5` | YES | 17 | 2¢ | 14% | $0.37 | open |
-| 2026-12-06 | `KXHIGHAUS-26DEC07-T58` | YES | 41 | 2¢ | 20% | $0.88 | open |
-| 2026-12-06 | `KXHIGHAUS-26DEC07-B64.5` | YES | 13 | 2¢ | 9% | $0.28 | open |
-| 2026-12-06 | `KXHIGHAUS-26DEC07-B60.5` | NO | 8 | 42¢ | 74% | $3.50 | open |
+| 2026-12-06 | `KXHIGHMIA-26DEC07-T89` | YES | 32 | 1¢ | 12% | $0.35 | lost -$0.35 |
+| 2026-12-06 | `KXHIGHMIA-26DEC07-B88.5` | YES | 23 | 3¢ | 19% | $0.74 | lost -$0.74 |
+| 2026-12-06 | `KXHIGHMIA-26DEC07-B86.5` | NO | 5 | 50¢ | 74% | $2.59 | lost -$2.59 |
+| 2026-12-06 | `KXHIGHMIA-26DEC07-B84.5` | NO | 4 | 52¢ | 77% | $2.15 | won $1.85 |
+| 2026-12-06 | `KXHIGHMIA-26DEC07-B82.5` | YES | 17 | 2¢ | 14% | $0.37 | lost -$0.37 |
+| 2026-12-06 | `KXHIGHAUS-26DEC07-T58` | YES | 41 | 2¢ | 20% | $0.88 | won $40.12 |
+| 2026-12-06 | `KXHIGHAUS-26DEC07-B64.5` | YES | 13 | 2¢ | 9% | $0.28 | lost -$0.28 |
+| 2026-12-06 | `KXHIGHAUS-26DEC07-B60.5` | NO | 8 | 42¢ | 74% | $3.50 | won $4.50 |
 | 2026-12-06 | `KXHIGHAUS-26DEC06-B78.5` | YES | 20 | 1¢ | 9% | $0.22 | lost -$0.22 |
 | 2026-12-06 | `KXHIGHAUS-26DEC06-B74.5` | NO | 50 | 1¢ | 74% | $0.54 | lost -$0.54 |
 | 2026-12-05 | `KXHIGHNY-26DEC06-T54` | NO | 7 | 47¢ | 69% | $3.42 | lost -$3.42 |
