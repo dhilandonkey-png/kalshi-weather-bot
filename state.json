@@ -1,6 +1,6 @@
 {
   "startingCashCents" : 100000,
-  "cashCents" : 1268,
+  "cashCents" : 922,
   "positions" : [ {
     "ticker" : "KXHIGHNY-26OCT23-T57",
     "eventTicker" : "KXHIGHNY-26OCT23",
@@ -10570,7 +10570,7 @@
     "costCents" : 54,
     "modelProbability" : 0.4338161648495105,
     "openedOn" : "2026-12-15",
-    "settled" : false,
+    "settled" : true,
     "payoutCents" : 0
   }, {
     "ticker" : "KXHIGHNY-26DEC15-B68.5",
@@ -10581,7 +10581,7 @@
     "costCents" : 26,
     "modelProbability" : 0.08829611480290323,
     "openedOn" : "2026-12-15",
-    "settled" : false,
+    "settled" : true,
     "payoutCents" : 0
   }, {
     "ticker" : "KXHIGHNY-26DEC15-B66.5",
@@ -10592,7 +10592,7 @@
     "costCents" : 39,
     "modelProbability" : 0.18686497286213977,
     "openedOn" : "2026-12-15",
-    "settled" : false,
+    "settled" : true,
     "payoutCents" : 0
   }, {
     "ticker" : "KXHIGHNY-26DEC15-B64.5",
@@ -10603,7 +10603,7 @@
     "costCents" : 475,
     "modelProbability" : 0.7423537021255167,
     "openedOn" : "2026-12-15",
-    "settled" : false,
+    "settled" : true,
     "payoutCents" : 0
   }, {
     "ticker" : "KXHIGHCHI-26DEC15-T38",
@@ -10614,7 +10614,7 @@
     "costCents" : 35,
     "modelProbability" : 0.12167256441386642,
     "openedOn" : "2026-12-15",
-    "settled" : false,
+    "settled" : true,
     "payoutCents" : 0
   }, {
     "ticker" : "KXHIGHCHI-26DEC15-B37.5",
@@ -10625,7 +10625,7 @@
     "costCents" : 70,
     "modelProbability" : 0.18686497286213977,
     "openedOn" : "2026-12-15",
-    "settled" : false,
+    "settled" : true,
     "payoutCents" : 0
   }, {
     "ticker" : "KXHIGHCHI-26DEC15-B35.5",
@@ -10636,8 +10636,8 @@
     "costCents" : 326,
     "modelProbability" : 0.7423537021255167,
     "openedOn" : "2026-12-15",
-    "settled" : false,
-    "payoutCents" : 0
+    "settled" : true,
+    "payoutCents" : 800
   }, {
     "ticker" : "KXHIGHCHI-26DEC15-B31.5",
     "eventTicker" : "KXHIGHCHI-26DEC15",
@@ -10647,7 +10647,7 @@
     "costCents" : 39,
     "modelProbability" : 0.135521098445129,
     "openedOn" : "2026-12-15",
-    "settled" : false,
+    "settled" : true,
     "payoutCents" : 0
   }, {
     "ticker" : "KXHIGHMIA-26DEC15-T79",
@@ -10658,7 +10658,7 @@
     "costCents" : 28,
     "modelProbability" : 0.12167256441386642,
     "openedOn" : "2026-12-15",
-    "settled" : false,
+    "settled" : true,
     "payoutCents" : 0
   }, {
     "ticker" : "KXHIGHMIA-26DEC15-B85.5",
@@ -10669,7 +10669,7 @@
     "costCents" : 32,
     "modelProbability" : 0.13552109844512905,
     "openedOn" : "2026-12-15",
-    "settled" : false,
+    "settled" : true,
     "payoutCents" : 0
   }, {
     "ticker" : "KXHIGHMIA-26DEC15-B83.5",
@@ -10680,7 +10680,7 @@
     "costCents" : 34,
     "modelProbability" : 0.2314878354278791,
     "openedOn" : "2026-12-15",
-    "settled" : false,
+    "settled" : true,
     "payoutCents" : 0
   }, {
     "ticker" : "KXHIGHMIA-26DEC15-B81.5",
@@ -10691,8 +10691,8 @@
     "costCents" : 171,
     "modelProbability" : 0.7423537021255167,
     "openedOn" : "2026-12-15",
-    "settled" : false,
-    "payoutCents" : 0
+    "settled" : true,
+    "payoutCents" : 300
   }, {
     "ticker" : "KXHIGHMIA-26DEC15-B79.5",
     "eventTicker" : "KXHIGHMIA-26DEC15",
@@ -10702,7 +10702,7 @@
     "costCents" : 138,
     "modelProbability" : 0.8131350271378602,
     "openedOn" : "2026-12-15",
-    "settled" : false,
+    "settled" : true,
     "payoutCents" : 0
   }, {
     "ticker" : "KXHIGHAUS-26DEC15-T63",
@@ -10713,7 +10713,7 @@
     "costCents" : 23,
     "modelProbability" : 0.12167256441386642,
     "openedOn" : "2026-12-15",
-    "settled" : false,
+    "settled" : true,
     "payoutCents" : 0
   }, {
     "ticker" : "KXHIGHAUS-26DEC15-B62.5",
@@ -10724,7 +10724,7 @@
     "costCents" : 37,
     "modelProbability" : 0.18686497286213977,
     "openedOn" : "2026-12-15",
-    "settled" : false,
+    "settled" : true,
     "payoutCents" : 0
   }, {
     "ticker" : "KXHIGHAUS-26DEC15-B58.5",
@@ -10735,7 +10735,7 @@
     "costCents" : 232,
     "modelProbability" : 0.7685121645721208,
     "openedOn" : "2026-12-15",
-    "settled" : false,
+    "settled" : true,
     "payoutCents" : 0
   }, {
     "ticker" : "KXHIGHAUS-26DEC15-B56.5",
@@ -10746,7 +10746,7 @@
     "costCents" : 22,
     "modelProbability" : 0.135521098445129,
     "openedOn" : "2026-12-15",
-    "settled" : false,
+    "settled" : true,
     "payoutCents" : 0
   }, {
     "ticker" : "KXHIGHNY-26DEC16-T57",
@@ -10899,6 +10899,204 @@
     "priceCents" : 17,
     "costCents" : 18,
     "modelProbability" : 0.25764629787448334,
+    "openedOn" : "2026-12-16",
+    "settled" : false,
+    "payoutCents" : 0
+  }, {
+    "ticker" : "KXHIGHNY-26DEC17-T41",
+    "eventTicker" : "KXHIGHNY-26DEC17",
+    "side" : "YES",
+    "contracts" : 30,
+    "priceCents" : 2,
+    "costCents" : 65,
+    "modelProbability" : 0.3085375372760062,
+    "openedOn" : "2026-12-16",
+    "settled" : false,
+    "payoutCents" : 0
+  }, {
+    "ticker" : "KXHIGHNY-26DEC17-B45.5",
+    "eventTicker" : "KXHIGHNY-26DEC17",
+    "side" : "NO",
+    "contracts" : 1,
+    "priceCents" : 78,
+    "costCents" : 80,
+    "modelProbability" : 0.864478901554871,
+    "openedOn" : "2026-12-16",
+    "settled" : false,
+    "payoutCents" : 0
+  }, {
+    "ticker" : "KXHIGHNY-26DEC17-B43.5",
+    "eventTicker" : "KXHIGHNY-26DEC17",
+    "side" : "NO",
+    "contracts" : 5,
+    "priceCents" : 32,
+    "costCents" : 168,
+    "modelProbability" : 0.7685121645721209,
+    "openedOn" : "2026-12-16",
+    "settled" : false,
+    "payoutCents" : 0
+  }, {
+    "ticker" : "KXHIGHNY-26DEC17-B41.5",
+    "eventTicker" : "KXHIGHNY-26DEC17",
+    "side" : "YES",
+    "contracts" : 4,
+    "priceCents" : 9,
+    "costCents" : 39,
+    "modelProbability" : 0.25764629787448334,
+    "openedOn" : "2026-12-16",
+    "settled" : false,
+    "payoutCents" : 0
+  }, {
+    "ticker" : "KXHIGHCHI-26DEC17-T34",
+    "eventTicker" : "KXHIGHCHI-26DEC17",
+    "side" : "YES",
+    "contracts" : 25,
+    "priceCents" : 2,
+    "costCents" : 54,
+    "modelProbability" : 0.20232832942163131,
+    "openedOn" : "2026-12-16",
+    "settled" : false,
+    "payoutCents" : 0
+  }, {
+    "ticker" : "KXHIGHCHI-26DEC17-B40.5",
+    "eventTicker" : "KXHIGHCHI-26DEC17",
+    "side" : "YES",
+    "contracts" : 14,
+    "priceCents" : 1,
+    "costCents" : 15,
+    "modelProbability" : 0.08829611480290323,
+    "openedOn" : "2026-12-16",
+    "settled" : false,
+    "payoutCents" : 0
+  }, {
+    "ticker" : "KXHIGHCHI-26DEC17-B38.5",
+    "eventTicker" : "KXHIGHCHI-26DEC17",
+    "side" : "YES",
+    "contracts" : 11,
+    "priceCents" : 4,
+    "costCents" : 47,
+    "modelProbability" : 0.18686497286213977,
+    "openedOn" : "2026-12-16",
+    "settled" : false,
+    "payoutCents" : 0
+  }, {
+    "ticker" : "KXHIGHCHI-26DEC17-B36.5",
+    "eventTicker" : "KXHIGHCHI-26DEC17",
+    "side" : "NO",
+    "contracts" : 2,
+    "priceCents" : 58,
+    "costCents" : 120,
+    "modelProbability" : 0.7423537021255167,
+    "openedOn" : "2026-12-16",
+    "settled" : false,
+    "payoutCents" : 0
+  }, {
+    "ticker" : "KXHIGHCHI-26DEC17-B34.5",
+    "eventTicker" : "KXHIGHCHI-26DEC17",
+    "side" : "NO",
+    "contracts" : 4,
+    "priceCents" : 47,
+    "costCents" : 195,
+    "modelProbability" : 0.7685121645721208,
+    "openedOn" : "2026-12-16",
+    "settled" : false,
+    "payoutCents" : 0
+  }, {
+    "ticker" : "KXHIGHCHI-26DEC16-B31.5",
+    "eventTicker" : "KXHIGHCHI-26DEC16",
+    "side" : "NO",
+    "contracts" : 28,
+    "priceCents" : 7,
+    "costCents" : 209,
+    "modelProbability" : 0.7423537021255167,
+    "openedOn" : "2026-12-16",
+    "settled" : false,
+    "payoutCents" : 0
+  }, {
+    "ticker" : "KXHIGHMIA-26DEC17-T72",
+    "eventTicker" : "KXHIGHMIA-26DEC17",
+    "side" : "YES",
+    "contracts" : 10,
+    "priceCents" : 2,
+    "costCents" : 22,
+    "modelProbability" : 0.12167256441386642,
+    "openedOn" : "2026-12-16",
+    "settled" : false,
+    "payoutCents" : 0
+  }, {
+    "ticker" : "KXHIGHMIA-26DEC17-B74.5",
+    "eventTicker" : "KXHIGHMIA-26DEC17",
+    "side" : "NO",
+    "contracts" : 1,
+    "priceCents" : 59,
+    "costCents" : 61,
+    "modelProbability" : 0.7423537021255167,
+    "openedOn" : "2026-12-16",
+    "settled" : false,
+    "payoutCents" : 0
+  }, {
+    "ticker" : "KXHIGHMIA-26DEC16-B71.5",
+    "eventTicker" : "KXHIGHMIA-26DEC16",
+    "side" : "NO",
+    "contracts" : 2,
+    "priceCents" : 52,
+    "costCents" : 108,
+    "modelProbability" : 0.7423537021255167,
+    "openedOn" : "2026-12-16",
+    "settled" : false,
+    "payoutCents" : 0
+  }, {
+    "ticker" : "KXHIGHAUS-26DEC17-T59",
+    "eventTicker" : "KXHIGHAUS-26DEC17",
+    "side" : "YES",
+    "contracts" : 27,
+    "priceCents" : 1,
+    "costCents" : 29,
+    "modelProbability" : 0.20232832942163131,
+    "openedOn" : "2026-12-16",
+    "settled" : false,
+    "payoutCents" : 0
+  }, {
+    "ticker" : "KXHIGHAUS-26DEC17-B65.5",
+    "eventTicker" : "KXHIGHAUS-26DEC17",
+    "side" : "YES",
+    "contracts" : 5,
+    "priceCents" : 2,
+    "costCents" : 11,
+    "modelProbability" : 0.08829611480290323,
+    "openedOn" : "2026-12-16",
+    "settled" : false,
+    "payoutCents" : 0
+  }, {
+    "ticker" : "KXHIGHAUS-26DEC17-B61.5",
+    "eventTicker" : "KXHIGHAUS-26DEC17",
+    "side" : "NO",
+    "contracts" : 7,
+    "priceCents" : 23,
+    "costCents" : 170,
+    "modelProbability" : 0.7423537021255167,
+    "openedOn" : "2026-12-16",
+    "settled" : false,
+    "payoutCents" : 0
+  }, {
+    "ticker" : "KXHIGHAUS-26DEC17-B59.5",
+    "eventTicker" : "KXHIGHAUS-26DEC17",
+    "side" : "YES",
+    "contracts" : 6,
+    "priceCents" : 6,
+    "costCents" : 39,
+    "modelProbability" : 0.2314878354278792,
+    "openedOn" : "2026-12-16",
+    "settled" : false,
+    "payoutCents" : 0
+  }, {
+    "ticker" : "KXHIGHAUS-26DEC16-B71.5",
+    "eventTicker" : "KXHIGHAUS-26DEC16",
+    "side" : "YES",
+    "contracts" : 13,
+    "priceCents" : 1,
+    "costCents" : 14,
+    "modelProbability" : 0.13552109844512905,
     "openedOn" : "2026-12-16",
     "settled" : false,
     "payoutCents" : 0
@@ -17267,122 +17465,122 @@
     "ticker" : "KXHIGHNY-26DEC15-T71",
     "modelProbability" : 0.006209680111437965,
     "marketProbability" : null,
-    "yesWon" : null
+    "yesWon" : false
   }, {
     "ticker" : "KXHIGHNY-26DEC15-T64",
     "modelProbability" : 0.4338161648495105,
     "marketProbability" : null,
-    "yesWon" : null
+    "yesWon" : false
   }, {
     "ticker" : "KXHIGHNY-26DEC15-B70.5",
     "modelProbability" : 0.027166769499525234,
     "marketProbability" : null,
-    "yesWon" : null
+    "yesWon" : false
   }, {
     "ticker" : "KXHIGHNY-26DEC15-B68.5",
     "modelProbability" : 0.08829611480290323,
     "marketProbability" : null,
-    "yesWon" : null
+    "yesWon" : false
   }, {
     "ticker" : "KXHIGHNY-26DEC15-B66.5",
     "modelProbability" : 0.18686497286213977,
     "marketProbability" : 0.11,
-    "yesWon" : null
+    "yesWon" : false
   }, {
     "ticker" : "KXHIGHNY-26DEC15-B64.5",
     "modelProbability" : 0.2576462978744833,
     "marketProbability" : 0.875,
-    "yesWon" : null
+    "yesWon" : true
   }, {
     "ticker" : "KXHIGHCHI-26DEC15-T38",
     "modelProbability" : 0.12167256441386642,
     "marketProbability" : null,
-    "yesWon" : null
+    "yesWon" : false
   }, {
     "ticker" : "KXHIGHCHI-26DEC15-T31",
     "modelProbability" : 0.06680723097650232,
     "marketProbability" : null,
-    "yesWon" : null
+    "yesWon" : false
   }, {
     "ticker" : "KXHIGHCHI-26DEC15-B37.5",
     "modelProbability" : 0.18686497286213977,
     "marketProbability" : 0.045,
-    "yesWon" : null
+    "yesWon" : false
   }, {
     "ticker" : "KXHIGHCHI-26DEC15-B35.5",
     "modelProbability" : 0.2576462978744833,
     "marketProbability" : 0.625,
-    "yesWon" : null
+    "yesWon" : false
   }, {
     "ticker" : "KXHIGHCHI-26DEC15-B33.5",
     "modelProbability" : 0.2314878354278792,
     "marketProbability" : 0.295,
-    "yesWon" : null
+    "yesWon" : true
   }, {
     "ticker" : "KXHIGHCHI-26DEC15-B31.5",
     "modelProbability" : 0.135521098445129,
     "marketProbability" : 0.015,
-    "yesWon" : null
+    "yesWon" : false
   }, {
     "ticker" : "KXHIGHMIA-26DEC15-T86",
     "modelProbability" : 0.06680723097650232,
     "marketProbability" : null,
-    "yesWon" : null
+    "yesWon" : false
   }, {
     "ticker" : "KXHIGHMIA-26DEC15-T79",
     "modelProbability" : 0.12167256441386642,
     "marketProbability" : null,
-    "yesWon" : null
+    "yesWon" : false
   }, {
     "ticker" : "KXHIGHMIA-26DEC15-B85.5",
     "modelProbability" : 0.13552109844512905,
     "marketProbability" : null,
-    "yesWon" : null
+    "yesWon" : false
   }, {
     "ticker" : "KXHIGHMIA-26DEC15-B83.5",
     "modelProbability" : 0.2314878354278791,
     "marketProbability" : 0.15,
-    "yesWon" : null
+    "yesWon" : false
   }, {
     "ticker" : "KXHIGHMIA-26DEC15-B81.5",
     "modelProbability" : 0.25764629787448334,
     "marketProbability" : 0.47,
-    "yesWon" : null
+    "yesWon" : false
   }, {
     "ticker" : "KXHIGHMIA-26DEC15-B79.5",
     "modelProbability" : 0.18686497286213977,
     "marketProbability" : 0.345,
-    "yesWon" : null
+    "yesWon" : true
   }, {
     "ticker" : "KXHIGHAUS-26DEC15-T63",
     "modelProbability" : 0.12167256441386642,
     "marketProbability" : null,
-    "yesWon" : null
+    "yesWon" : false
   }, {
     "ticker" : "KXHIGHAUS-26DEC15-T56",
     "modelProbability" : 0.06680723097650232,
     "marketProbability" : null,
-    "yesWon" : null
+    "yesWon" : false
   }, {
     "ticker" : "KXHIGHAUS-26DEC15-B62.5",
     "modelProbability" : 0.18686497286213977,
     "marketProbability" : null,
-    "yesWon" : null
+    "yesWon" : false
   }, {
     "ticker" : "KXHIGHAUS-26DEC15-B60.5",
     "modelProbability" : 0.2576462978744833,
     "marketProbability" : 0.295,
-    "yesWon" : null
+    "yesWon" : false
   }, {
     "ticker" : "KXHIGHAUS-26DEC15-B58.5",
     "modelProbability" : 0.2314878354278792,
     "marketProbability" : 0.635,
-    "yesWon" : null
+    "yesWon" : true
   }, {
     "ticker" : "KXHIGHAUS-26DEC15-B56.5",
     "modelProbability" : 0.135521098445129,
     "marketProbability" : 0.045,
-    "yesWon" : null
+    "yesWon" : false
   }, {
     "ticker" : "KXHIGHNY-26DEC16-T64",
     "modelProbability" : 3.5011971100118444E-10,
@@ -17502,6 +17700,126 @@
     "ticker" : "KXHIGHAUS-26DEC16-B65.5",
     "modelProbability" : 0.25764629787448334,
     "marketProbability" : 0.165,
+    "yesWon" : null
+  }, {
+    "ticker" : "KXHIGHNY-26DEC17-T48",
+    "modelProbability" : 0.01513008643585767,
+    "marketProbability" : null,
+    "yesWon" : null
+  }, {
+    "ticker" : "KXHIGHNY-26DEC17-T41",
+    "modelProbability" : 0.3085375372760062,
+    "marketProbability" : 0.015,
+    "yesWon" : null
+  }, {
+    "ticker" : "KXHIGHNY-26DEC17-B47.5",
+    "modelProbability" : 0.05167714454064465,
+    "marketProbability" : 0.015,
+    "yesWon" : null
+  }, {
+    "ticker" : "KXHIGHNY-26DEC17-B45.5",
+    "modelProbability" : 0.13552109844512905,
+    "marketProbability" : 0.23,
+    "yesWon" : null
+  }, {
+    "ticker" : "KXHIGHNY-26DEC17-B43.5",
+    "modelProbability" : 0.2314878354278791,
+    "marketProbability" : 0.685,
+    "yesWon" : null
+  }, {
+    "ticker" : "KXHIGHNY-26DEC17-B41.5",
+    "modelProbability" : 0.25764629787448334,
+    "marketProbability" : 0.085,
+    "yesWon" : null
+  }, {
+    "ticker" : "KXHIGHCHI-26DEC17-T41",
+    "modelProbability" : 0.0333764496109632,
+    "marketProbability" : null,
+    "yesWon" : null
+  }, {
+    "ticker" : "KXHIGHCHI-26DEC17-T34",
+    "modelProbability" : 0.20232832942163131,
+    "marketProbability" : 0.015,
+    "yesWon" : null
+  }, {
+    "ticker" : "KXHIGHCHI-26DEC17-B40.5",
+    "modelProbability" : 0.08829611480290323,
+    "marketProbability" : null,
+    "yesWon" : null
+  }, {
+    "ticker" : "KXHIGHCHI-26DEC17-B38.5",
+    "modelProbability" : 0.18686497286213977,
+    "marketProbability" : 0.035,
+    "yesWon" : null
+  }, {
+    "ticker" : "KXHIGHCHI-26DEC17-B36.5",
+    "modelProbability" : 0.2576462978744833,
+    "marketProbability" : 0.425,
+    "yesWon" : null
+  }, {
+    "ticker" : "KXHIGHCHI-26DEC17-B34.5",
+    "modelProbability" : 0.2314878354278792,
+    "marketProbability" : 0.535,
+    "yesWon" : null
+  }, {
+    "ticker" : "KXHIGHMIA-26DEC17-T79",
+    "modelProbability" : 0.06680723097650232,
+    "marketProbability" : null,
+    "yesWon" : null
+  }, {
+    "ticker" : "KXHIGHMIA-26DEC17-T72",
+    "modelProbability" : 0.12167256441386642,
+    "marketProbability" : 0.015,
+    "yesWon" : null
+  }, {
+    "ticker" : "KXHIGHMIA-26DEC17-B78.5",
+    "modelProbability" : 0.13552109844512905,
+    "marketProbability" : 0.105,
+    "yesWon" : null
+  }, {
+    "ticker" : "KXHIGHMIA-26DEC17-B76.5",
+    "modelProbability" : 0.2314878354278791,
+    "marketProbability" : 0.265,
+    "yesWon" : null
+  }, {
+    "ticker" : "KXHIGHMIA-26DEC17-B74.5",
+    "modelProbability" : 0.25764629787448334,
+    "marketProbability" : 0.415,
+    "yesWon" : null
+  }, {
+    "ticker" : "KXHIGHMIA-26DEC17-B72.5",
+    "modelProbability" : 0.18686497286213977,
+    "marketProbability" : 0.185,
+    "yesWon" : null
+  }, {
+    "ticker" : "KXHIGHAUS-26DEC17-T66",
+    "modelProbability" : 0.0333764496109632,
+    "marketProbability" : null,
+    "yesWon" : null
+  }, {
+    "ticker" : "KXHIGHAUS-26DEC17-T59",
+    "modelProbability" : 0.20232832942163131,
+    "marketProbability" : null,
+    "yesWon" : null
+  }, {
+    "ticker" : "KXHIGHAUS-26DEC17-B65.5",
+    "modelProbability" : 0.08829611480290323,
+    "marketProbability" : 0.015,
+    "yesWon" : null
+  }, {
+    "ticker" : "KXHIGHAUS-26DEC17-B63.5",
+    "modelProbability" : 0.18686497286213977,
+    "marketProbability" : 0.135,
+    "yesWon" : null
+  }, {
+    "ticker" : "KXHIGHAUS-26DEC17-B61.5",
+    "modelProbability" : 0.2576462978744833,
+    "marketProbability" : 0.775,
+    "yesWon" : null
+  }, {
+    "ticker" : "KXHIGHAUS-26DEC17-B59.5",
+    "modelProbability" : 0.2314878354278792,
+    "marketProbability" : 0.055,
     "yesWon" : null
   } ]
 }
