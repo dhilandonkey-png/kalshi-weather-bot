@@ -1,17 +1,17 @@
 # Paper trading report
 
-Updated 2026-12-16T22:12:39.920614066Z. Fake money only; see the README.
+Updated 2026-12-17T19:00:23.425523258Z. Fake money only; see the README.
 
 | | |
 |---|---|
 | Starting cash | $1000.00 |
-| Cash now | $9.22 |
-| In open positions (cost) | $30.90 |
-| Realized profit | -$959.88 |
-| Settled positions | 977 (180 won) |
-| Predictions graded | 999 |
-| Brier score, model | 0.1578 |
-| Brier score, market | 0.1128 |
+| Cash now | $14.22 |
+| In open positions (cost) | $28.39 |
+| Realized profit | -$957.39 |
+| Settled positions | 982 (183 won) |
+| Predictions graded | 1003 |
+| Brier score, model | 0.1580 |
+| Brier score, market | 0.1135 |
 
 Lower Brier is better. The model only has a real edge if its score beats the market's.
 
@@ -25,10 +25,10 @@ Lower Brier is better. The model only has a real edge if its score beats the mar
 | 2026-12-16 | `KXHIGHCHI-26DEC16-B37.5` | YES | 10 | 1¢ | 9% | $0.11 | open |
 | 2026-12-16 | `KXHIGHCHI-26DEC16-B35.5` | YES | 5 | 6¢ | 19% | $0.32 | open |
 | 2026-12-16 | `KXHIGHCHI-26DEC16-B33.5` | NO | 5 | 29¢ | 74% | $1.53 | open |
-| 2026-12-16 | `KXHIGHMIA-26DEC16-T74` | YES | 12 | 1¢ | 12% | $0.13 | open |
-| 2026-12-16 | `KXHIGHMIA-26DEC16-B73.5` | YES | 1 | 12¢ | 19% | $0.13 | open |
-| 2026-12-16 | `KXHIGHMIA-26DEC16-B69.5` | NO | 2 | 50¢ | 77% | $1.04 | open |
-| 2026-12-16 | `KXHIGHMIA-26DEC16-B67.5` | YES | 2 | 6¢ | 14% | $0.13 | open |
+| 2026-12-16 | `KXHIGHMIA-26DEC16-T74` | YES | 12 | 1¢ | 12% | $0.13 | lost -$0.13 |
+| 2026-12-16 | `KXHIGHMIA-26DEC16-B73.5` | YES | 1 | 12¢ | 19% | $0.13 | won $0.87 |
+| 2026-12-16 | `KXHIGHMIA-26DEC16-B69.5` | NO | 2 | 50¢ | 77% | $1.04 | won $0.96 |
+| 2026-12-16 | `KXHIGHMIA-26DEC16-B67.5` | YES | 2 | 6¢ | 14% | $0.13 | lost -$0.13 |
 | 2026-12-16 | `KXHIGHAUS-26DEC16-T65` | YES | 38 | 2¢ | 31% | $0.82 | open |
 | 2026-12-16 | `KXHIGHAUS-26DEC16-B69.5` | YES | 2 | 7¢ | 14% | $0.15 | open |
 | 2026-12-16 | `KXHIGHAUS-26DEC16-B67.5` | NO | 9 | 25¢ | 77% | $2.37 | open |
@@ -45,7 +45,7 @@ Lower Brier is better. The model only has a real edge if its score beats the mar
 | 2026-12-16 | `KXHIGHCHI-26DEC16-B31.5` | NO | 28 | 7¢ | 74% | $2.09 | open |
 | 2026-12-16 | `KXHIGHMIA-26DEC17-T72` | YES | 10 | 2¢ | 12% | $0.22 | open |
 | 2026-12-16 | `KXHIGHMIA-26DEC17-B74.5` | NO | 1 | 59¢ | 74% | $0.61 | open |
-| 2026-12-16 | `KXHIGHMIA-26DEC16-B71.5` | NO | 2 | 52¢ | 74% | $1.08 | open |
+| 2026-12-16 | `KXHIGHMIA-26DEC16-B71.5` | NO | 2 | 52¢ | 74% | $1.08 | won $0.92 |
 | 2026-12-16 | `KXHIGHAUS-26DEC17-T59` | YES | 27 | 1¢ | 20% | $0.29 | open |
 | 2026-12-16 | `KXHIGHAUS-26DEC17-B65.5` | YES | 5 | 2¢ | 9% | $0.11 | open |
 | 2026-12-16 | `KXHIGHAUS-26DEC17-B61.5` | NO | 7 | 23¢ | 74% | $1.70 | open |
