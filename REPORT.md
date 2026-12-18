@@ -1,17 +1,17 @@
 # Paper trading report
 
-Updated 2026-12-17T19:00:23.425523258Z. Fake money only; see the README.
+Updated 2026-12-18T18:54:13.791586147Z. Fake money only; see the README.
 
 | | |
 |---|---|
 | Starting cash | $1000.00 |
-| Cash now | $14.22 |
-| In open positions (cost) | $28.39 |
-| Realized profit | -$957.39 |
-| Settled positions | 982 (183 won) |
-| Predictions graded | 1003 |
-| Brier score, model | 0.1580 |
-| Brier score, market | 0.1135 |
+| Cash now | $10.58 |
+| In open positions (cost) | $22.64 |
+| Realized profit | -$966.78 |
+| Settled positions | 1009 (188 won) |
+| Predictions graded | 1031 |
+| Brier score, model | 0.1600 |
+| Brier score, market | 0.1140 |
 
 Lower Brier is better. The model only has a real edge if its score beats the market's.
 
@@ -19,38 +19,70 @@ Lower Brier is better. The model only has a real edge if its score beats the mar
 
 | Opened | Market | Side | Contracts | Price | Model | Cost | Result |
 |---|---|---|---|---|---|---|---|
-| 2026-12-16 | `KXHIGHNY-26DEC16-T57` | YES | 35 | 14¢ | 100% | $5.20 | open |
-| 2026-12-16 | `KXHIGHNY-26DEC16-B57.5` | NO | 22 | 17¢ | 100% | $3.96 | open |
-| 2026-12-16 | `KXHIGHCHI-26DEC16-T31` | YES | 17 | 2¢ | 20% | $0.37 | open |
-| 2026-12-16 | `KXHIGHCHI-26DEC16-B37.5` | YES | 10 | 1¢ | 9% | $0.11 | open |
-| 2026-12-16 | `KXHIGHCHI-26DEC16-B35.5` | YES | 5 | 6¢ | 19% | $0.32 | open |
-| 2026-12-16 | `KXHIGHCHI-26DEC16-B33.5` | NO | 5 | 29¢ | 74% | $1.53 | open |
+| 2026-12-18 | `KXHIGHNY-26DEC19-T40` | YES | 36 | 2¢ | 31% | $0.77 | open |
+| 2026-12-18 | `KXHIGHNY-26DEC19-B44.5` | YES | 8 | 3¢ | 14% | $0.26 | open |
+| 2026-12-18 | `KXHIGHNY-26DEC19-B40.5` | NO | 5 | 36¢ | 74% | $1.89 | open |
+| 2026-12-18 | `KXHIGHNY-26DEC18-T44` | YES | 15 | 1¢ | 12% | $0.17 | open |
+| 2026-12-18 | `KXHIGHNY-26DEC18-B50.5` | YES | 17 | 1¢ | 14% | $0.19 | open |
+| 2026-12-18 | `KXHIGHNY-26DEC18-B48.5` | YES | 14 | 3¢ | 23% | $0.45 | open |
+| 2026-12-18 | `KXHIGHNY-26DEC18-B46.5` | NO | 41 | 4¢ | 74% | $1.76 | open |
+| 2026-12-18 | `KXHIGHNY-26DEC18-B44.5` | YES | 20 | 1¢ | 19% | $0.22 | open |
+| 2026-12-18 | `KXHIGHCHI-26DEC19-T38` | YES | 39 | 2¢ | 31% | $0.84 | open |
+| 2026-12-18 | `KXHIGHCHI-26DEC19-B40.5` | NO | 5 | 40¢ | 77% | $2.09 | open |
+| 2026-12-18 | `KXHIGHCHI-26DEC19-B38.5` | YES | 1 | 18¢ | 26% | $0.20 | open |
+| 2026-12-18 | `KXHIGHCHI-26DEC18-T37` | YES | 31 | 1¢ | 20% | $0.34 | open |
+| 2026-12-18 | `KXHIGHCHI-26DEC18-B36.5` | YES | 9 | 5¢ | 23% | $0.48 | open |
+| 2026-12-18 | `KXHIGHCHI-26DEC18-B34.5` | NO | 45 | 4¢ | 74% | $1.93 | open |
+| 2026-12-18 | `KXHIGHCHI-26DEC18-B32.5` | YES | 22 | 1¢ | 19% | $0.24 | open |
+| 2026-12-18 | `KXHIGHCHI-26DEC18-B30.5` | YES | 9 | 1¢ | 9% | $0.10 | open |
+| 2026-12-18 | `KXHIGHMIA-26DEC19-T69` | YES | 23 | 1¢ | 20% | $0.25 | open |
+| 2026-12-18 | `KXHIGHMIA-26DEC19-B73.5` | NO | 3 | 44¢ | 81% | $1.38 | open |
+| 2026-12-18 | `KXHIGHMIA-26DEC19-B69.5` | YES | 10 | 3¢ | 23% | $0.33 | open |
+| 2026-12-18 | `KXHIGHMIA-26DEC18-T75` | NO | 6 | 19¢ | 69% | $1.21 | open |
+| 2026-12-18 | `KXHIGHMIA-26DEC18-B79.5` | YES | 10 | 1¢ | 14% | $0.11 | open |
+| 2026-12-18 | `KXHIGHMIA-26DEC18-B77.5` | YES | 8 | 3¢ | 23% | $0.26 | open |
+| 2026-12-18 | `KXHIGHMIA-26DEC18-B75.5` | YES | 1 | 14¢ | 26% | $0.15 | open |
+| 2026-12-18 | `KXHIGHAUS-26DEC19-T60` | YES | 22 | 1¢ | 12% | $0.24 | open |
+| 2026-12-18 | `KXHIGHAUS-26DEC19-B66.5` | NO | 1 | 79¢ | 86% | $0.81 | open |
+| 2026-12-18 | `KXHIGHAUS-26DEC19-B64.5` | NO | 4 | 47¢ | 77% | $1.95 | open |
+| 2026-12-18 | `KXHIGHAUS-26DEC19-B62.5` | YES | 2 | 16¢ | 26% | $0.34 | open |
+| 2026-12-18 | `KXHIGHAUS-26DEC19-B60.5` | YES | 19 | 2¢ | 19% | $0.41 | open |
+| 2026-12-18 | `KXHIGHAUS-26DEC18-B68.5` | NO | 10 | 22¢ | 81% | $2.33 | open |
+| 2026-12-18 | `KXHIGHAUS-26DEC18-B66.5` | YES | 6 | 7¢ | 26% | $0.45 | open |
+| 2026-12-18 | `KXHIGHAUS-26DEC18-B64.5` | YES | 29 | 1¢ | 23% | $0.32 | open |
+| 2026-12-18 | `KXHIGHAUS-26DEC18-B62.5` | YES | 15 | 1¢ | 14% | $0.17 | open |
+| 2026-12-16 | `KXHIGHNY-26DEC16-T57` | YES | 35 | 14¢ | 100% | $5.20 | lost -$5.20 |
+| 2026-12-16 | `KXHIGHNY-26DEC16-B57.5` | NO | 22 | 17¢ | 100% | $3.96 | lost -$3.96 |
+| 2026-12-16 | `KXHIGHCHI-26DEC16-T31` | YES | 17 | 2¢ | 20% | $0.37 | lost -$0.37 |
+| 2026-12-16 | `KXHIGHCHI-26DEC16-B37.5` | YES | 10 | 1¢ | 9% | $0.11 | lost -$0.11 |
+| 2026-12-16 | `KXHIGHCHI-26DEC16-B35.5` | YES | 5 | 6¢ | 19% | $0.32 | lost -$0.32 |
+| 2026-12-16 | `KXHIGHCHI-26DEC16-B33.5` | NO | 5 | 29¢ | 74% | $1.53 | won $3.47 |
 | 2026-12-16 | `KXHIGHMIA-26DEC16-T74` | YES | 12 | 1¢ | 12% | $0.13 | lost -$0.13 |
 | 2026-12-16 | `KXHIGHMIA-26DEC16-B73.5` | YES | 1 | 12¢ | 19% | $0.13 | won $0.87 |
 | 2026-12-16 | `KXHIGHMIA-26DEC16-B69.5` | NO | 2 | 50¢ | 77% | $1.04 | won $0.96 |
 | 2026-12-16 | `KXHIGHMIA-26DEC16-B67.5` | YES | 2 | 6¢ | 14% | $0.13 | lost -$0.13 |
-| 2026-12-16 | `KXHIGHAUS-26DEC16-T65` | YES | 38 | 2¢ | 31% | $0.82 | open |
-| 2026-12-16 | `KXHIGHAUS-26DEC16-B69.5` | YES | 2 | 7¢ | 14% | $0.15 | open |
-| 2026-12-16 | `KXHIGHAUS-26DEC16-B67.5` | NO | 9 | 25¢ | 77% | $2.37 | open |
-| 2026-12-16 | `KXHIGHAUS-26DEC16-B65.5` | YES | 1 | 17¢ | 26% | $0.18 | open |
-| 2026-12-16 | `KXHIGHNY-26DEC17-T41` | YES | 30 | 2¢ | 31% | $0.65 | open |
-| 2026-12-16 | `KXHIGHNY-26DEC17-B45.5` | NO | 1 | 78¢ | 86% | $0.80 | open |
-| 2026-12-16 | `KXHIGHNY-26DEC17-B43.5` | NO | 5 | 32¢ | 77% | $1.68 | open |
-| 2026-12-16 | `KXHIGHNY-26DEC17-B41.5` | YES | 4 | 9¢ | 26% | $0.39 | open |
-| 2026-12-16 | `KXHIGHCHI-26DEC17-T34` | YES | 25 | 2¢ | 20% | $0.54 | open |
-| 2026-12-16 | `KXHIGHCHI-26DEC17-B40.5` | YES | 14 | 1¢ | 9% | $0.15 | open |
-| 2026-12-16 | `KXHIGHCHI-26DEC17-B38.5` | YES | 11 | 4¢ | 19% | $0.47 | open |
-| 2026-12-16 | `KXHIGHCHI-26DEC17-B36.5` | NO | 2 | 58¢ | 74% | $1.20 | open |
-| 2026-12-16 | `KXHIGHCHI-26DEC17-B34.5` | NO | 4 | 47¢ | 77% | $1.95 | open |
-| 2026-12-16 | `KXHIGHCHI-26DEC16-B31.5` | NO | 28 | 7¢ | 74% | $2.09 | open |
-| 2026-12-16 | `KXHIGHMIA-26DEC17-T72` | YES | 10 | 2¢ | 12% | $0.22 | open |
-| 2026-12-16 | `KXHIGHMIA-26DEC17-B74.5` | NO | 1 | 59¢ | 74% | $0.61 | open |
+| 2026-12-16 | `KXHIGHAUS-26DEC16-T65` | YES | 38 | 2¢ | 31% | $0.82 | lost -$0.82 |
+| 2026-12-16 | `KXHIGHAUS-26DEC16-B69.5` | YES | 2 | 7¢ | 14% | $0.15 | won $1.85 |
+| 2026-12-16 | `KXHIGHAUS-26DEC16-B67.5` | NO | 9 | 25¢ | 77% | $2.37 | won $6.63 |
+| 2026-12-16 | `KXHIGHAUS-26DEC16-B65.5` | YES | 1 | 17¢ | 26% | $0.18 | lost -$0.18 |
+| 2026-12-16 | `KXHIGHNY-26DEC17-T41` | YES | 30 | 2¢ | 31% | $0.65 | lost -$0.65 |
+| 2026-12-16 | `KXHIGHNY-26DEC17-B45.5` | NO | 1 | 78¢ | 86% | $0.80 | won $0.20 |
+| 2026-12-16 | `KXHIGHNY-26DEC17-B43.5` | NO | 5 | 32¢ | 77% | $1.68 | lost -$1.68 |
+| 2026-12-16 | `KXHIGHNY-26DEC17-B41.5` | YES | 4 | 9¢ | 26% | $0.39 | lost -$0.39 |
+| 2026-12-16 | `KXHIGHCHI-26DEC17-T34` | YES | 25 | 2¢ | 20% | $0.54 | lost -$0.54 |
+| 2026-12-16 | `KXHIGHCHI-26DEC17-B40.5` | YES | 14 | 1¢ | 9% | $0.15 | lost -$0.15 |
+| 2026-12-16 | `KXHIGHCHI-26DEC17-B38.5` | YES | 11 | 4¢ | 19% | $0.47 | lost -$0.47 |
+| 2026-12-16 | `KXHIGHCHI-26DEC17-B36.5` | NO | 2 | 58¢ | 74% | $1.20 | won $0.80 |
+| 2026-12-16 | `KXHIGHCHI-26DEC17-B34.5` | NO | 4 | 47¢ | 77% | $1.95 | lost -$1.95 |
+| 2026-12-16 | `KXHIGHCHI-26DEC16-B31.5` | NO | 28 | 7¢ | 74% | $2.09 | lost -$2.09 |
+| 2026-12-16 | `KXHIGHMIA-26DEC17-T72` | YES | 10 | 2¢ | 12% | $0.22 | lost -$0.22 |
+| 2026-12-16 | `KXHIGHMIA-26DEC17-B74.5` | NO | 1 | 59¢ | 74% | $0.61 | lost -$0.61 |
 | 2026-12-16 | `KXHIGHMIA-26DEC16-B71.5` | NO | 2 | 52¢ | 74% | $1.08 | won $0.92 |
-| 2026-12-16 | `KXHIGHAUS-26DEC17-T59` | YES | 27 | 1¢ | 20% | $0.29 | open |
-| 2026-12-16 | `KXHIGHAUS-26DEC17-B65.5` | YES | 5 | 2¢ | 9% | $0.11 | open |
-| 2026-12-16 | `KXHIGHAUS-26DEC17-B61.5` | NO | 7 | 23¢ | 74% | $1.70 | open |
-| 2026-12-16 | `KXHIGHAUS-26DEC17-B59.5` | YES | 6 | 6¢ | 23% | $0.39 | open |
-| 2026-12-16 | `KXHIGHAUS-26DEC16-B71.5` | YES | 13 | 1¢ | 14% | $0.14 | open |
+| 2026-12-16 | `KXHIGHAUS-26DEC17-T59` | YES | 27 | 1¢ | 20% | $0.29 | lost -$0.29 |
+| 2026-12-16 | `KXHIGHAUS-26DEC17-B65.5` | YES | 5 | 2¢ | 9% | $0.11 | lost -$0.11 |
+| 2026-12-16 | `KXHIGHAUS-26DEC17-B61.5` | NO | 7 | 23¢ | 74% | $1.70 | lost -$1.70 |
+| 2026-12-16 | `KXHIGHAUS-26DEC17-B59.5` | YES | 6 | 6¢ | 23% | $0.39 | lost -$0.39 |
+| 2026-12-16 | `KXHIGHAUS-26DEC16-B71.5` | YES | 13 | 1¢ | 14% | $0.14 | lost -$0.14 |
 | 2026-12-15 | `KXHIGHNY-26DEC15-T64` | YES | 50 | 1¢ | 43% | $0.54 | lost -$0.54 |
 | 2026-12-15 | `KXHIGHNY-26DEC15-B68.5` | YES | 24 | 1¢ | 9% | $0.26 | lost -$0.26 |
 | 2026-12-15 | `KXHIGHNY-26DEC15-B66.5` | YES | 3 | 12¢ | 19% | $0.39 | lost -$0.39 |
